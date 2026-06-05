@@ -1,0 +1,13 @@
+{
+  "name": "api-tarefas-supabase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node tests/smoke.test.mjs && node --check server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
